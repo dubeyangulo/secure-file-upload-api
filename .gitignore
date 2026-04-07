@@ -1,13 +1,20 @@
+# IDE
+.idea/
+.vscode/
+
+# Build
+target/
+
+# Logs
+*.log
+
+# Env
 .env
 .env.*
 !.env.example
 
-target/
-*.log
-.env
-.env.*
+# Archivos subidos
 uploads/
 
-.idea/
-.vscode/
+# Mac
 .DS_Store
