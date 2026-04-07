@@ -2,3 +2,12 @@
 .env.*
 !.env.example
 
+target/
+*.log
+.env
+.env.*
+uploads/
+
+.idea/
+.vscode/
+.DS_Store
