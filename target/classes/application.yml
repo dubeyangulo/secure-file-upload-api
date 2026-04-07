@@ -1,0 +1,29 @@
+server:
+  port: 8082
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5433/secure_file_db
+    username: secure_user
+    password: secure_pass
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 5MB
+
+app:
+  jwt:
+    secret: "c2VjdXJlLWZpbGUtYXBpLXNlY3JldC1rZXktc2VjdXJlLWZpbGUtYXBpLXNlY3JldA=="
+    expiration-ms: 3600000
+
+file:
+  upload-dir: uploads
+  max-size-bytes: 5242880
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html

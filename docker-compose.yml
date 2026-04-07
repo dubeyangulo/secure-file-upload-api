@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:14
+    container_name: secure-file-postgres
+    environment:
+      POSTGRES_USER: secure_user
+      POSTGRES_PASSWORD: secure_pass
+      POSTGRES_DB: secure_file_db
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres-secure-file:/var/lib/postgresql/data
+
+volumes:
+  postgres-secure-file:
